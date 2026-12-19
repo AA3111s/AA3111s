@@ -7,7 +7,7 @@
 
 - 📫 You can reach me on my [mail](mailto:aman.ankur%40icloud.com?subject=Your%20Subject&body=Body%20text)
 
-- 🔭 I’m currently doing **Competitive Programming in CPP and learning Data Structures and Algorithms using CPP**
+- 🔭 I’m currently doing **Competitive Programming in CPP, learning DSA using CPP and learning Dart + Flutter for cross-application development.**
 
 
 <h3 align="left">Connect with me:</h3>
